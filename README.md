@@ -1,5 +1,5 @@
 <h1 align="center">Hi I'm Shreyansh</h1>
-<h3 align="center">Backend Developer|I share knowledge through my code</h3>
+<h3 align="center">Backend Developer| AI </h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=shreyansh234567&label=Profile%20views&color=0e75b6&style=flat" alt="shreyansh234567" /> </p>
 
